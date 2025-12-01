@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Revati | Frontend Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Floating Elements -->
+    <div class="floating floating-1"></div>
+    <div class="floating floating-2"></div>
+    
+    <!-- Navigation -->
+    <nav class="navlist glass" id="navbar">
+        <ul>
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="About.html" class="nav-link active">About</a></li>
+            <li><a href="project.html" class="nav-link">Projects</a></li>
+            <li><a href="Internship.html" class="nav-link">Experience</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="portfolio-container" id="about">
+        <div class="left-container">
+            <div class="content">
+                <div class="section-header">
+                    <h2>About Me</h2>
+                    <p>Get to know me better</p>
+                </div>
+                
+                <div class="about-section">
+                    <div class="about-content">
+                        <h3>Who I Am</h3>
+                        <p>Recent BCA graduate with a strong foundation in computer science and programming, seeking an entry-level position to leverage technical skills in [Industry/Field]. Eager to contribute to a dynamic team and gain practical experience in software development and IT solutions.</p>
+                        
+                        <div class="info-box">
+                            <h3>Education</h3>
+                            <div class="info-item">
+                                <h4>Bachelor of Computer Application (BCA)</h4>
+                                <p class="institution">Rani Channamma University, BLDEA'S A.S.P. College, Vijayapura</p>
+                                <p class="duration">08/2021 – 09/2024 | GPA: 80.43%</p>
+                            </div>
+                            <div class="info-item">
+                                <h4>Pre-University (PCM)</h4>
+                                <p class="institution">Chetana PU Science College, Vijayapura</p>
+                                <p class="duration">04/2019 – 02/2021 | Percentage: 80%</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.style.background = 'rgba(15, 23, 42, 0.9)';
+                navbar.style.backdropFilter = 'blur(10px)';
+                navbar.style.boxShadow = '0 4px 30px rgba(0, 0, 0, 0.1)';
+            } else {
+                navbar.style.background = 'rgba(15, 23, 42, 0.7)';
+                navbar.style.backdropFilter = 'blur(10px)';
+                navbar.style.boxShadow = 'none';
+            }
+        });
+
+        // Set active nav link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            if(link.href === window.location.href) {
+                document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+                link.classList.add('active');
+            }
+        });
+    </script>
+</body>
+</html>
